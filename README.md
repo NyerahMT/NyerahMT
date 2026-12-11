@@ -40,10 +40,10 @@ width="720"
 
 | Port | Commits ahead | GitHub attributed |
 |:---|---:|---:|
+| **Principia iOS** | 39 | 39 |
 | **Fluid Engine Swift** | 23 | 2 |
-| **Principia iOS** | 0 | 39 |
 | **Rigs of Rods iOS** | 0 | 0 |
-| **Total** | **23** | **41** |
+| **Total** | **62** | **41** |
 
 <sub>
 "Commits ahead" measures development currently added beyond upstream.

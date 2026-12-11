@@ -106,18 +106,18 @@ Live repository history · 3 active ports
 <g>
     <polygon
         points="
-            120,199
-            138,187
-            230,187
-            212,199
+            120,196
+            138,184
+            230,184
+            212,196
         "
         fill="#79c0ff"
     />
 
     <polygon
         points="
-            212,199
-            230,187
+            212,196
+            230,184
             230,216
             212,228
         "
@@ -126,19 +126,19 @@ Live repository history · 3 active ports
 
     <rect
         x="120"
-        y="199"
+        y="196"
         width="92"
-        height="29"
+        height="32"
         rx="3"
         fill="#1f6feb"
     />
 
     <text
         x="166.0"
-        y="177"
+        y="174"
         text-anchor="middle"
         class="number"
-    >23</text>
+    >62</text>
 
     <text
         x="173.0"
